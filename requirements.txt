@@ -1,0 +1,9 @@
+streamlit
+deepface
+tf-keras
+opencv-python-headless
+pandas
+openpyxl
+pillow
+supabase
+numpy
